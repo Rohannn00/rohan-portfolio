@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rohan Hinge — Level Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Rohan Hinge</a>
+    <ul class="nav-links">
+      <li><a href="#work">Levels</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+
+    <!-- Video slot — add your video file here later -->
+    <div class="hero-media">
+      <video
+        class="hero-video"
+        autoplay muted loop playsinline
+        poster="images/hero-poster.jpg">
+        <source src="images/hero-bg.mp4" type="video/mp4"/>
+      </video>
+      <div class="hero-dim"></div>
+    </div>
+
+    <!-- Hero Text -->
+    <div class="hero-text">
+      <p class="hero-sub">Level Designer</p>
+      <h1 class="hero-name">
+        Rohan<br>
+        Hinge
+      </h1>
+      <div class="hero-tags">
+        <span>🎮 Unreal Engine</span>
+        <span>⚔️ Stealth · Combat</span>
+        <span>🏰 Environmental Storytelling</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll-indicator">
+      <div class="scroll-bar"></div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- LEVELS -->
+  <section class="work-section" id="work">
+    <h2 class="section-title">Levels</h2>
+
+    <div class="cards-grid">
+
+      <!-- CARD 1 -->
+        <a href="project-raigad.html" class="card card-wide">
+        <div class="card-thumb">
+          <img src="images/raigad-cover.jpg" alt="Whispers of Raigad"/>
+          <div class="card-thumb-overlay"></div>
+        </div>
+        <div class="card-info">
+          <div class="card-tags">
+            <span class="tag">Solo</span>
+            <span class="tag">Unreal Engine</span>
+            <span class="tag">3.5 Months</span>
+          </div>
+          <h3 class="card-name">Whispers of Raigad</h3>
+          <p class="card-blurb">A third-person stealth–combat experience set within a fort inspired by the strategic architecture of Chhatrapati Shivaji Maharaj's hill forts.</p>
+          <span class="card-arrow">View Project →</span>
+        </div>
+      </a>
+
+      <!-- CARD 2 — placeholder -->
+      <a href="#" class="card">
+        <div class="card-thumb no-img">
+          <span>Coming Soon</span>
+        </div>
+        <div class="card-info">
+          <div class="card-tags">
+            <span class="tag">Unreal Engine</span>
+          </div>
+          <h3 class="card-name">Next Project</h3>
+          <p class="card-blurb">Description of your next level design project will go here.</p>
+          <span class="card-arrow">View Project →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-wrap">
+      <h2 class="about-title">About Me</h2>
+      <div class="about-content">
+        <p>
+          I'm a level designer with experience creating fully playable
+          <strong>stealth–combat levels</strong> and <strong>open-world outpost designs</strong>
+          in non-linear formats, emphasizing player flow, risk-reward, and readability.
+        </p>
+        <p>
+          My work draws from the strategic design of <strong>Indian hill forts</strong>
+          and titles like <strong>Ghost of Tsushima</strong>. I build spaces that
+          reward exploration and respect player intelligence.
+        </p>
+        <p>
+          Notable work includes <strong>Whispers of Raigad</strong> — a solo level
+          built over 3.5 months, 3 full playtests and 4 major iterations.
+        </p>
+        <div class="tools">
+          <span>Unreal Engine 5</span>
+          <span>Autodesk Maya</span>
+          <span>Adobe Photoshop</span>
+          <span>Blockout Design</span>
+          <span>Playtesting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-wrap">
+      <p class="contact-name">Rohan Hinge</p>
+      <p class="contact-role">Level Designer · UE5</p>
+      <div class="contact-row">
+        <a href="mailto:your@email.com" class="contact-link">your@email.com</a>
+        <a href="#" class="contact-link" target="_blank">LinkedIn</a>
+        <a href="#" class="contact-link" target="_blank">Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© 2025 Rohan Hinge</span>
+    <span>Level Designer · Unreal Engine</span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

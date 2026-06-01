@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Whispers of Raigad — Rohan Hinge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/project.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar solid" id="navbar">
+    <a href="index.html" class="nav-logo">Rohan Hinge</a>
+    <ul class="nav-links">
+      <li><a href="index.html#work">Levels</a></li>
+      <li><a href="index.html#about">About Me</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO — project name over video -->
+  <section class="proj-hero">
+    <div class="hero-media">
+      <video
+        class="hero-video"
+        autoplay muted loop playsinline
+        poster="images/raigad-poster.jpg">
+        <source src="images/raigad-hero.mp4" type="video/mp4"/>
+      </video>
+      <div class="hero-dim"></div>
+    </div>
+    <div class="proj-hero-text">
+      <p class="hero-sub">Solo Project · Unreal Engine</p>
+      <h1 class="proj-title">
+        Whispers<br>of Raigad
+      </h1>
+      <p class="proj-hero-desc">A third-person stealth–combat experience</p>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-bar"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- STICKY PILL NAV -->
+  <div class="pill-nav-wrap" id="pillNavWrap">
+    <nav class="pill-nav" id="pillNav">
+      <a class="pill" href="#sec-roles" data-sec="sec-roles">Roles & Tools</a>
+      <a class="pill" href="#sec-overview" data-sec="sec-overview">Level Overview</a>
+      <a class="pill" href="#sec-beats" data-sec="sec-beats">Walkthrough</a>
+      <a class="pill" href="#sec-process" data-sec="sec-process">My Process</a>
+      <a class="pill" href="#sec-paper" data-sec="sec-paper">Paper Design</a>
+    </nav>
+  </div>
+  <!-- ALL INFO SECTIONS -->
+  <div class="proj-body">
+
+   
+
+    <!-- ── SECTION 2: ROLES & TOOLS ── -->
+    <section class="info-section" id="sec-roles">
+      <div class="info-label">Roles & Tools</div>
+
+      <!-- Stats grid -->
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <span class="stat-label">Development Time</span>
+          <span class="stat-value">~3.5 Months</span>
+          <span class="stat-note">(part-time)</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">Role</span>
+          <span class="stat-value">Solo Level Designer</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">Engine</span>
+          <span class="stat-value">Unreal Engine</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">Playtests</span>
+          <span class="stat-value">3</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">Iterations</span>
+          <span class="stat-value">4</span>
+        </div>
+
+      </div>
+
+      <!-- Responsibilities -->
+      <div class="resp-block">
+        <span class="resp-label">Responsibilities</span>
+        <p class="resp-text">
+          Level layout, blockout, iteration, Blueprint scripting,
+          pacing, and environmental storytelling.
+        </p>
+      </div>
+
+      <!-- Tools -->
+      <div class="tools-block">
+        <span class="resp-label">Tools</span>
+        <div class="tools-list">
+          <div class="tool-card">
+            <span class="tool-name">Blockout Tools Plugin</span>
+            <span class="tool-by">by Dimitry Karpukhin</span>
+          </div>
+          <div class="tool-card">
+            <span class="tool-name">AGLS Pack</span>
+            <span class="tool-by">by Jacob W</span>
+          </div>
+          <div class="tool-card">
+            <span class="tool-name">Fire VFX</span>
+            <span class="tool-by">Visual Effects Asset</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+<!-- ── SECTION 3: LEVEL OVERVIEW + VIDEO ── -->
+    <section class="info-section" id="sec-overview">
+      <div class="info-label">Level Overview</div>
+
+      <div class="overview-split">
+
+        <!-- LEFT — concise info -->
+        <div class="overview-left">
+          <div class="overview-item">
+            <span class="ov-label">Setting</span>
+            <span class="ov-value">A Maratha hill fort inspired by Chhatrapati Shivaji Maharaj's strategic architecture</span>
+          </div>
+          <div class="overview-item">
+            <span class="ov-label">Genre</span>
+            <span class="ov-value">Third-Person Stealth–Combat</span>
+          </div>
+          <div class="overview-item">
+            <span class="ov-label">Format</span>
+            <span class="ov-value">Non-linear, open outpost with multiple approach routes</span>
+          </div>
+          <div class="overview-item">
+            <span class="ov-label">Focus</span>
+            <span class="ov-value">Player-driven exploration, vertical traversal, environmental storytelling</span>
+          </div>
+          <div class="overview-item">
+            <span class="ov-label">Structure</span>
+            <span class="ov-value">Guided narrative progression across distinct districts — Base, Barracks, Market, Citadel</span>
+          </div>
+        </div>
+
+        <!-- RIGHT — YouTube commentary -->
+        <div class="overview-right">
+          <div class="video-label">Designer Commentary</div>
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/YWY36P8VP34"
+              title="Whispers of Raigad — Designer Commentary"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- ── SECTION: WALKTHROUGH PER BEAT ── -->
+   <section class="info-section beats-section" id="sec-beats">
+      <div class="info-label">Walkthrough Per Beat</div>
+      <p class="beats-subtitle">Focused on the level's golden path and main quest progression.</p>
+
+      <div class="beats-layout">
+
+        <!-- LEFT — beat list -->
+        <div class="beats-list" id="beatsList">
+
+          <div class="beat-item active" data-beat="1"
+            data-video="https://www.youtube-nocookie.com/embed/31g6ZPzXLX0"
+            data-title="Beat 1 — Arrival & Narrative Context"
+            data-district="Base District"
+            data-goals="Orientation · Environmental Storytelling · Safe Onboarding"
+            data-desc="The player begins at the base of the fort, where destroyed homes, debris, and environmental damage communicate the aftermath of an invasion. This opening space establishes tone and narrative context."
+            data-elements="Low enemy density for safe player onboarding|Strong visual landmarks guiding vertical progression|Emphasis on environmental storytelling over exposition">
+            <div class="beat-thumb">
+              <img src="https://img.youtube.com/vi/31g6ZPzXLX0/mqdefault.jpg" alt="Beat 1"/>
+              <div class="beat-thumb-dim"></div>
+            </div>
+            <div class="beat-item-info">
+              <span class="beat-num">Beat 1</span>
+              <span class="beat-short">Arrival & Narrative Context</span>
+            </div>
+          </div>
+
+         <!-- BEAT 2 -->
+          <div class="beat-item" data-beat="2"
+            data-video="https://www.youtube-nocookie.com/embed/016zJqrZuXQ"
+            data-title="Beat 2 — Infiltration & Navigation Challenge"
+            data-district="Ascent Routes"
+            data-goals="Exploration · Spatial Confusion · Player Choice"
+            data-desc="As the player ascends the fort, paths intentionally branch and overlap, inspired by the defensive maze-like layouts of Shivaji-era hill forts. This beat challenges the player's spatial awareness while rewarding observation and exploration."
+            data-elements="Intentionally non-linear pathing with readable landmarks|Optional stealth-focused Milkmaid Path with narrative reward|Navigation designed to encourage player-led discovery">
+            <div class="beat-thumb">
+              <img src="https://img.youtube.com/vi/016zJqrZuXQ/mqdefault.jpg" alt="Beat 2"/>
+              <div class="beat-thumb-dim"></div>
+            </div>
+            <div class="beat-item-info">
+              <span class="beat-num">Beat 2</span>
+              <span class="beat-short">Infiltration & Navigation Challenge</span>
+            </div>
+          </div>
+
+          <!-- BEAT 3 -->
+          <div class="beat-item" data-beat="3"
+            data-video="https://www.youtube-nocookie.com/embed/awNZ4x0mz1M"
+            data-title="Beat 3 — First Major Conflict"
+            data-district="Barracks District"
+            data-goals="Tension Spike · Combat/Stealth Validation · Emotional Stakes"
+            data-desc="The barracks function as the first high-pressure encounter zone, validating the player's chosen playstyle. The primary objective—rescuing prisoners—adds emotional weight while reinforcing mechanical mastery."
+            data-elements="Noticeably increased enemy density|Multiple approach vectors and entry points|Strong use of vertical positions for stealth takedowns|Support for both stealth-first and combat-forward playstyles">
+            <div class="beat-thumb">
+              <img src="https://img.youtube.com/vi/awNZ4x0mz1M/mqdefault.jpg" alt="Beat 3"/>
+              <div class="beat-thumb-dim"></div>
+            </div>
+            <div class="beat-item-info">
+              <span class="beat-num">Beat 3</span>
+              <span class="beat-short">First Major Conflict</span>
+            </div>
+          </div>
+
+          <!-- BEAT 4 -->
+          <div class="beat-item" data-beat="4"
+            data-video="https://www.youtube-nocookie.com/embed/kZewb0ZZwZk"
+            data-title="Beat 4 — Mid-Level Escalation & Traversal Focus"
+            data-district="Market District"
+            data-goals="Momentum Shift · Traversal Mastery · Dynamic Pacing"
+            data-desc="Following the prisoner rescue, the player pursues an enemy leader through the market district. This beat shifts pacing toward fast movement, rooftop traversal, and reactive decision-making."
+            data-elements="Roof-based traversal routes reinforcing spatial mastery|Chase-driven pacing that maintains narrative urgency|Blended stealth and movement mechanics">
+            <div class="beat-thumb">
+              <img src="https://img.youtube.com/vi/kZewb0ZZwZk/mqdefault.jpg" alt="Beat 4"/>
+              <div class="beat-thumb-dim"></div>
+            </div>
+            <div class="beat-item-info">
+              <span class="beat-num">Beat 4</span>
+              <span class="beat-short">Mid-Level Escalation & Traversal Focus</span>
+            </div>
+          </div>
+
+          <!-- BEAT 5 -->
+          <div class="beat-item" data-beat="5"
+            data-video="https://www.youtube-nocookie.com/embed/kFIzk76aYQ4"
+            data-title="Beat 5 — Final Infiltration Challenge"
+            data-district="Citadel District"
+            data-goals="Peak Tension · Player Mastery · High-Risk Stealth"
+            data-desc="The citadel serves as the climactic stealth challenge. The objective—retrieving the sword without raising the alarm—tests everything the player has learned across the level."
+            data-elements="Three distinct infiltration routes (two stealth-focused, one main route)|Multiple interior entry points supporting player-driven planning|High risk–reward stealth gameplay|Maximum player agency with minimal hand-holding">
+            <div class="beat-thumb">
+              <img src="https://img.youtube.com/vi/kFIzk76aYQ4/mqdefault.jpg" alt="Beat 5"/>
+              <div class="beat-thumb-dim"></div>
+            </div>
+            <div class="beat-item-info">
+              <span class="beat-num">Beat 5</span>
+              <span class="beat-short">Final Infiltration Challenge</span>
+            </div>
+          </div>
+
+          <!-- BEAT 6 -->
+          <div class="beat-item" data-beat="6"
+            data-video="https://www.youtube-nocookie.com/embed/vbvmaIa95ho"
+            data-title="Beat 6 — Resolution & Escape"
+            data-district="Citadel District"
+            data-goals="Decompression · Narrative Closure · Contrast"
+            data-desc="After retrieving the sword, the player escapes through the back gate. This final beat intentionally reduces pressure, providing emotional release and clear narrative resolution."
+            data-elements="Reduced enemy presence to signal success|Strong contrast to the high-tension citadel encounter|Clean narrative and gameplay closure">
+            <div class="beat-thumb">
+              <img src="https://img.youtube.com/vi/vbvmaIa95ho/mqdefault.jpg" alt="Beat 6"/>
+              <div class="beat-thumb-dim"></div>
+            </div>
+            <div class="beat-item-info">
+              <span class="beat-num">Beat 6</span>
+              <span class="beat-short">Resolution & Escape</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT — video player -->
+        <div class="beats-player">
+          <div class="video-wrap" id="beatVideoWrap">
+            <iframe
+              id="beatVideo"
+              src="https://www.youtube-nocookie.com/embed/31g6ZPzXLX0"
+              title="Beat Video"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Beat info below -->
+      <div class="beat-overview" id="beatOverview">
+        <div class="beat-ov-header">
+          <span class="beat-ov-label">Beat Overview</span>
+        </div>
+        <div class="beat-ov-body">
+          <div class="beat-ov-top">
+            <h3 class="beat-ov-title" id="beatTitle">Beat 1 — Arrival & Narrative Context</h3>
+            <span class="beat-ov-district" id="beatDistrict">Base District</span>
+          </div>
+          <div class="beat-ov-goals">
+            <span class="ov-label">Design Goals</span>
+            <span class="beat-goals-text" id="beatGoals">Orientation · Environmental Storytelling · Safe Onboarding</span>
+          </div>
+          <p class="beat-ov-desc" id="beatDesc">The player begins at the base of the fort, where destroyed homes, debris, and environmental damage communicate the aftermath of an invasion. This opening space establishes tone and narrative context.</p>
+          <div class="beat-elements">
+            <span class="ov-label">Key Design Elements</span>
+            <ul class="beat-elements-list" id="beatElements">
+              <li>Low enemy density for safe player onboarding</li>
+              <li>Strong visual landmarks guiding vertical progression</li>
+              <li>Emphasis on environmental storytelling over exposition</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!-- ── SECTION: MY PROCESS — RESEARCH ── -->
+    <!-- ── SECTION: MY PROCESS — RESEARCH ── -->
+    <section class="info-section process-section" id="sec-process">
+      <div class="info-label">My Process</div>
+      <p class="beats-subtitle">How I researched, analyzed, and translated real-world fort design into a playable level.</p>
+
+      <div class="process-flow">
+
+        <!-- STEP 1 -->
+        <div class="flow-step">
+          <div class="flow-step-left">
+            <div class="flow-num">01</div>
+            <div class="flow-line"></div>
+          </div>
+          <div class="flow-step-right">
+            <div class="flow-main">
+              <div class="flow-main-text">
+                <span class="flow-tag">Starting Point</span>
+                <h3 class="flow-title">Defining Project Goals</h3>
+                <p class="flow-desc">I started by clearly defining what I wanted to achieve before touching the engine — six clear goals that would guide every design decision.</p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">
+                  Read More <span class="arrow">↓</span>
+                </button>
+              </div>
+            </div>
+            <div class="flow-expanded" style="display:none;">
+              <div class="goals-list">
+                <div class="goal-row"><span class="goal-idx">1</span><span class="goal-text">Make a non-linear level with multiple choices for the player to explore.</span></div>
+                <div class="goal-row"><span class="goal-idx">2</span><span class="goal-text">Explain the narrative and lore through the level environment.</span></div>
+                <div class="goal-row"><span class="goal-idx">3</span><span class="goal-text">Give the player choice of both combat and stealth gameplay.</span></div>
+                <div class="goal-row"><span class="goal-idx">4</span><span class="goal-text">Show LD skills — design ideas, exploration, environmental design, use of space.</span></div>
+                <div class="goal-row"><span class="goal-idx">5</span><span class="goal-text">Show uniqueness and structural design of Shivaji Maharaj forts and their strategic design.</span></div>
+                <div class="goal-row"><span class="goal-idx">6</span><span class="goal-text">Replicate originality while maintaining game elements without confusing the player.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="flow-step">
+          <div class="flow-step-left">
+            <div class="flow-num">02</div>
+            <div class="flow-line"></div>
+          </div>
+          <div class="flow-step-right">
+            <div class="flow-main">
+              <div class="flow-main-text">
+                <span class="flow-tag">Fort Analysis</span>
+                <h3 class="flow-title">Analyzing King Shivaji Era Forts</h3>
+                <p class="flow-desc">I studied real Maratha hill fort layouts and asked myself key structural and design questions to understand what made them defensively and spatially unique.</p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">
+                  Read More <span class="arrow">↓</span>
+                </button>
+              </div>
+              <div class="flow-main-image">
+                <img src="images/fort-layouts.jpg" alt="Real Fort Layouts" />
+                <span class="img-caption-flow">Real Maratha fort layouts studied during research</span>
+              </div>
+            </div>
+            <div class="flow-expanded" style="display:none;">
+              <div class="questions-grid">
+                <div class="question-card"><span class="q-icon">?</span><span class="q-text">What makes each fort unique?</span></div>
+                <div class="question-card"><span class="q-icon">?</span><span class="q-text">What geography makes them different?</span></div>
+                <div class="question-card"><span class="q-icon">?</span><span class="q-text">How does the structure help with defense?</span></div>
+                <div class="question-card"><span class="q-icon">?</span><span class="q-text">How many gates does each fort have and why?</span></div>
+                <div class="question-card"><span class="q-icon">?</span><span class="q-text">How is the citadel protected?</span></div>
+                <div class="question-card"><span class="q-icon">?</span><span class="q-text">What are the common elements between them?</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="flow-step">
+          <div class="flow-step-left">
+            <div class="flow-num">03</div>
+            <div class="flow-line"></div>
+          </div>
+          <div class="flow-step-right">
+          <div class="flow-main">
+              <div class="flow-main-text">
+                <span class="flow-tag">Game Research</span>
+                <h3 class="flow-title">Playing Ghost of Tsushima & Taking Notes</h3>
+                <p class="flow-desc">I played Ghost of Tsushima and watched fort walkthroughs, taking structured notes on how game designers handled the same spatial problems I was trying to solve.</p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">
+                  Read More <span class="arrow">↓</span>
+                </button>
+              </div>
+              <div class="flow-main-image">
+                <img src="images/ingame-reference.jpg" alt="In-game References" />
+                <span class="img-caption-flow">In-game fort references studied from Ghost of Tsushima</span>
+              </div>
+            </div>
+            <div class="flow-expanded" style="display:none;">
+              <div class="notes-grid">
+                <div class="note-item"><span class="note-dot"></span><span>Similar districts across forts</span></div>
+                <div class="note-item"><span class="note-dot"></span><span>Fort locations and terrain use</span></div>
+                <div class="note-item"><span class="note-dot"></span><span>Enemy density and patrol paths</span></div>
+                <div class="note-item"><span class="note-dot"></span><span>What playstyle each fort supports</span></div>
+                <div class="note-item"><span class="note-dot"></span><span>How verticality and traversal is managed</span></div>
+                <div class="note-item"><span class="note-dot"></span><span>How landmarks guide the player</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="flow-step flow-step-last">
+          <div class="flow-step-left">
+            <div class="flow-num">04</div>
+          </div>
+          <div class="flow-step-right">
+            <div class="flow-main">
+              <div class="flow-main-text">
+                <span class="flow-tag">Synthesis</span>
+                <h3 class="flow-title">Common Elements Found in Both Types of Forts</h3>
+                <p class="flow-desc">Cross-referencing real Maratha forts with game forts revealed a shared design vocabulary — the backbone of the level.</p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">
+                  See All Elements <span class="arrow">↓</span>
+                </button>
+              </div>
+            </div>
+            <div class="flow-expanded" style="display:none;">
+              <div class="elements-cloud">
+                <span class="el-tag">Milkmaid Path</span>
+                <span class="el-tag highlight">Main Route</span>
+                <span class="el-tag">Hatti Gate</span>
+                <span class="el-tag highlight">Stealth Route</span>
+                <span class="el-tag">Kalyan Gate</span>
+                <span class="el-tag highlight">Water Tank</span>
+                <span class="el-tag highlight">Storage</span>
+                <span class="el-tag highlight">Stables</span>
+                <span class="el-tag">Citadel (Balekilla)</span>
+                <span class="el-tag highlight">Temple</span>
+                <span class="el-tag highlight">Residence / Market</span>
+                <span class="el-tag">Machis</span>
+                <span class="el-tag">Jangya (Height Attack Gap)</span>
+                <span class="el-tag highlight">Torch</span>
+                <span class="el-tag highlight">Merging Paths</span>
+                <span class="el-tag highlight">Secret Paths</span>
+                <span class="el-tag highlight">Hatches (Enter / Exit)</span>
+                <span class="el-tag highlight">Collectables / Loot</span>
+                <span class="el-tag highlight">Environmental Hazard</span>
+                <span class="el-tag highlight">Mughal Huts</span>
+                <span class="el-tag highlight">Barracks</span>
+              </div>
+            </div>
+          </div>
+       </div>
+
+        <!-- STEP 5 -->
+        <div class="flow-step flow-step-last">
+          <div class="flow-step-left">
+            <div class="flow-num">05</div>
+          </div>
+          <div class="flow-step-right">
+            <div class="flow-main">
+              <div class="flow-main-text">
+                <span class="flow-tag">Visual Research</span>
+                <h3 class="flow-title">References</h3>
+                <p class="flow-desc">A collection of visual references I gathered from real fort photography, architectural studies, and game screenshots that informed the look, feel, and structure of the level.</p>
+                <button class="read-more-btn ref-toggle-btn" onclick="toggleReference(this)">
+                  View References <span class="arrow">↓</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hidden reference image — expands on click -->
+            <div class="ref-image-wrap" style="display:none;">
+              <img
+                src="images/references.jpg"
+                alt="Project References"
+                class="ref-image"
+                onclick="openLightbox(this.src)"
+              />
+              <span class="img-caption-flow">Click image to expand fullscreen</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <img src="" alt="Reference" id="lightboxImg" />
+    </div>
+
+    <!-- ── BACK LINK ── -->
+     <!-- ── SECTION: PAPER DESIGN ── -->
+    <section class="info-section paper-section" id="sec-paper">
+      <div class="info-label">Paper Design</div>
+
+      <div class="paper-split">
+
+        <!-- LEFT — description -->
+        <div class="paper-desc-block">
+          <p class="paper-desc">
+            I used paper layouts to map player flow, district connections,
+            and alternate routes before blockout for each section of my level.
+            This helped establish a clear main path while supporting stealth
+            and exploration options.
+          </p>
+          <p class="paper-desc">
+            These are my rough paper layouts done during the process —
+            drawn before touching the engine to think through space,
+            pacing, and player choice freely.
+          </p>
+          <!-- Slide counter -->
+          <div class="paper-counter">
+            <span class="counter-current">1</span>
+            <span class="counter-sep">/</span>
+            <span class="counter-total">9</span>
+          </div>
+          <!-- Dot indicators -->
+          <div class="paper-dots">
+            <span class="paper-dot active" onclick="goToSlide(0)"></span>
+            <span class="paper-dot" onclick="goToSlide(1)"></span>
+            <span class="paper-dot" onclick="goToSlide(2)"></span>
+            <span class="paper-dot" onclick="goToSlide(3)"></span>
+            <span class="paper-dot" onclick="goToSlide(4)"></span>
+            <span class="paper-dot" onclick="goToSlide(5)"></span>
+            <span class="paper-dot" onclick="goToSlide(6)"></span>
+            <span class="paper-dot" onclick="goToSlide(7)"></span>
+            <span class="paper-dot" onclick="goToSlide(8)"></span>
+          </div>
+          <!-- Arrows -->
+          <div class="paper-arrows">
+            <button class="paper-arrow" onclick="prevSlide()" aria-label="Previous">←</button>
+            <button class="paper-arrow" onclick="nextSlide()" aria-label="Next">→</button>
+          </div>
+        </div>
+
+        <!-- RIGHT — image slider -->
+        <div class="paper-slider-wrap">
+          <div class="paper-slider" id="paperSlider">
+
+            <div class="paper-slide active">
+              <img src="images/paper-1.jpg" alt="Paper Layout 1" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 01</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-2.jpg" alt="Paper Layout 2" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 02</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-3.jpg" alt="Paper Layout 3" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 03</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-4.jpg" alt="Paper Layout 4" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 04</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-5.jpg" alt="Paper Layout 5" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 05</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-6.jpg" alt="Paper Layout 6" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 06</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-7.jpg" alt="Paper Layout 7" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 07</div>
+            </div>
+
+            <div class="paper-slide">
+              <img src="images/paper-8.jpg" alt="Paper Layout 8" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 08</div>
+            </div>
+             <div class="paper-slide">
+              <img src="images/paper-9.jpg" alt="Paper Layout 9" onclick="openLightbox(this.src)"/>
+              <div class="slide-label">Layout 09</div>
+            </div>
+
+          </div>
+        </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <div class="back-row">
+      <a href="index.html" class="back-link">← Back to all levels</a>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© 2025 Rohan Hinge</span>
+    <span>Level Designer · Unreal Engine</span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
